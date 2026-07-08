@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6j0194/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0194/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6j0194_001-T.yaml, hash: 'sha256:45368e75c5a9e10d8ebbb929079b62d8f0e955eafc1ea286c74fc6d4e2747c3c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0194_001-T.markers.yaml, hash: 'sha256:af78aacc9bee9b135815c080fee9aca2f715c152bf1e332b6e635033e145f7fc'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 20853
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0194_T_001-0640c26.h.1
+    span:
+    - body
+    - 0
+    - 20853
+  label: 理趣釋重釋記
+  type: section
+  level: 2
+metadata:
+  title: 理趣釋重釋記
+  identifiers:
+    krp: KR6j0194
+    canon: T
+    vol: '61'
+    'no': '2240'
+  tags:
+    kr-categories: KR6j
+  source:
+    repository: tls-texts
+    path: data/tls/KR6j0194.xml
+  edition:
+    short: T
+hash: sha256:b296cb96784ddee4be4d64e17dc1bb30a44b1b61c24697f5971ae2580eb10bc1

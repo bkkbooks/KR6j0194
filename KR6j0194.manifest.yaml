@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6j0194/v1
+canonical_location: https://kanripo.org/bkk/KR6j0194/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6j0194_001.yaml, hash: 'sha256:60b97dcfc9ac45a7054db34eb00aca23f4d15a7bce0cd0a7337efd1882dac847'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0194_001.markers.yaml, hash: 'sha256:334471a74733b6f5474c048b11c1d98934a19f458f8289339631d08418d19eb3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 20853
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0194_T_001-0640c26.h.1
+    span:
+    - body
+    - 0
+    - 20853
+  label: 理趣釋重釋記
+  type: section
+  level: 2
+metadata:
+  title: 理趣釋重釋記
+  identifiers:
+    krp: KR6j0194
+    canon: T
+    vol: '61'
+    'no': '2240'
+  tags:
+    kr-categories: KR6j
+  source:
+    repository: tls-texts
+    path: data/tls/KR6j0194.xml
+  edition:
+    short: bkk
+hash: sha256:35474adccebdf5f9804ca9bed785f9b0d909a05ef7a92b16c1e738734c4713db
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
